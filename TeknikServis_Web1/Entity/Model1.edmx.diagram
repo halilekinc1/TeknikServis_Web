@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="c6e8096aaab94bffaef1b76f8d1bb2d9" Name="Diagram1">
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblAdmin" Width="1.5" PointX="7.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblAraclar" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblArıza" Width="1.5" PointX="9.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblCari" Width="1.5" PointX="3" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblDepartman" Width="1.5" PointX="0.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblFaturaBilgi" Width="1.5" PointX="5.25" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblFaturaDetay" Width="1.5" PointX="7.5" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblGıder" Width="1.5" PointX="10.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblHakkımızda" Width="1.5" PointX="10.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblKategori" Width="1.5" PointX="3.75" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblNotlarım" Width="1.5" PointX="11.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblPersonel" Width="1.5" PointX="3" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblUrun" Width="1.5" PointX="6" PointY="14" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblUrunHareket" Width="1.5" PointX="8.25" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.TblUrunkabul" Width="1.5" PointX="5.25" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.Tbluruntakıp" Width="1.5" PointX="11.75" PointY="9.75" IsExpanded="true" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblFaturaBilgi_TblCari" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblUrunHareket_TblCari" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblUrunkabul_TblCari" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblPersonel_TblDepartman" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblFaturaBilgi_TblPersonel" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblFaturaDetay_TblFaturaBilgi" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblUrun_TblKategori" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblUrunHareket_TblPersonel" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblUrunkabul_TblPersonel" ManuallyRouted="false" />
+        <AssociationConnector Association="TeknikServisveÜrünTakipModel.FK_TblUrunHareket_TblUrun" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="TeknikServisveÜrünTakipModel.Tblİletisim" Width="1.5" PointX="12.375" PointY="12.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
